@@ -1,6 +1,6 @@
-# ML Paper Review · v0
+# ML Paper Review
 
-[Download the latest ZIP](downloads/review-ml-paper.zip) or [keep a copy of v0](downloads/releases/review-ml-paper-v0.zip). Extract it. Move the complete review-ml-paper folder into ~/.agents/skills/ for your user account or .agents/skills/ in a repository for a project installation. Choose one location. Keep the agents and references folders beside SKILL.md. See [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills).
+[Download the latest ZIP](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/main/downloads/review-ml-paper.zip) or [keep a copy of v0](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0/downloads/releases/review-ml-paper-v0.zip). Extract it. Move the complete review-ml-paper folder into ~/.agents/skills/ for your user account or .agents/skills/ in a repository for a project installation. Choose one location. Keep the agents and references folders beside SKILL.md. See [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills).
 
 Start a new Codex session. Type $review-ml-paper and select the skill. If it does not appear, check for an extra nested folder, then restart Codex. A quick test with invented data follows.
 
@@ -32,6 +32,10 @@ Return to this repository. Compare its version with the heading in SKILL.md. Bac
 - [Scientific evidence](review-ml-paper/references/audit.md)
 - [Sentence-level editing](review-ml-paper/references/editing.md)
 - [Figures, tables and captions](review-ml-paper/references/visuals.md)
+
+## Track updates with Git
+
+If you prefer Git, clone this repository outside the skills directory. Copy the inner `review-ml-paper` folder to your chosen skills location. To update, run `git pull --ff-only` in the clone and replace the installed copy. The main branch tracks the current release. The `v0` tag pins the original package.
 
 ## Release history
 
