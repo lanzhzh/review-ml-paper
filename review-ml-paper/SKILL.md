@@ -3,7 +3,7 @@ name: review-ml-paper
 description: Review and revise machine learning manuscripts for evidence, reader comprehension and scientific writing. Use for full draft reviews, targeted section edits, figure audits, pre-submission checks and revision comparisons.
 ---
 
-# ML Paper Review · v0.3
+# ML Paper Review · v0.4
 
 ## Student reading list
 
@@ -18,6 +18,8 @@ Start with the guide that addresses the draft's current weakness. The exercises 
 | Sentences are individually correct but hard to follow | [George Gopen and Judith Swan, The Science of Scientific Writing](https://psychology.yale.edu/sites/default/files/gopenswan_onsciencewriting.pdf) · topic and stress positions | Underline what each sentence starts from and circle the idea emphasized at its end. Check how the next sentence picks up that idea. |
 | Readers misinterpret the theorem or comparison | [Aaditya Ramdas, Checklist for effectively writing papers in stat-ML](https://web.stanford.edu/~aramdas/checklists/aadi-paper-checklist.pdf) · mathematics, figures and flow | Read each theorem apart from its proof. Recover the assumptions, interpret the result and name the empirical claim it leaves open. |
 
+For review examples and exercises, see [Reading public reviews as an author](references/review-cases.md).
+
 See [public review skill references](references/continuity.md#public-practice-references) for examples of related editorial practice.
 
 ## Scope
@@ -31,6 +33,8 @@ For a title, abstract or introduction edit, apply the [opening check](references
 Use [supervision and repair priorities](references/supervision.md) for full reviews and submission checks. Choose tests by claim, trace a documented case across text and visuals where available, and lead the memo with the highest-impact repair and its completion test. Keep all sentence edits in the ledger. The guide credits HKUSTDial Supervisor-Skills and is licensed under CC BY-NC-SA 4.0.
 
 For empirical results, apply the [comparison checks](references/comparisons.md) before rewriting the headline. Separate control from cause, compare against a neutral alternative and match each cost to its quality outcome. Follow the final handoff checks when packaging reviews.
+
+For full reviews, reviewer responses and revised drafts, use [reviewer objections and repairs](references/reviewer.md). Name the contribution worth preserving, check whether the manuscript already answers each major objection, and request only evidence that could change the conclusion. Reassess each objection against the revised text separately.
 
 ## Full review
 

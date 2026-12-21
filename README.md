@@ -1,6 +1,6 @@
 # ML Paper Review
 
-[Download v0.3](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.3/downloads/releases/review-ml-paper-v0.3.zip) or [keep a copy of v0](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0/downloads/releases/review-ml-paper-v0.zip). Extract it. Move the complete review-ml-paper folder into ~/.agents/skills/ for your user account or .agents/skills/ in a repository for a project installation. Choose one location. Keep the agents and references folders beside SKILL.md. See [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills).
+[Download v0.4](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.4/downloads/releases/review-ml-paper-v0.4.zip) or [keep a copy of v0](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0/downloads/releases/review-ml-paper-v0.zip). Extract it. Move the complete review-ml-paper folder into ~/.agents/skills/ for your user account or .agents/skills/ in a repository for a project installation. Choose one location. Keep the agents and references folders beside SKILL.md. See [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills).
 
 Start a new Codex session. Type $review-ml-paper and select the skill. If it does not appear, check for an extra nested folder, then restart Codex. A quick test with invented data follows.
 
@@ -13,6 +13,12 @@ Expect a distinction between token time and full-request latency and a two-perce
 Attach the authoritative manuscript in an environment approved for the work. Include relevant source tables, previous reviews and publication restrictions. Do not upload private drafts to the download website.
 
 > Use $review-ml-paper for a full English review of this draft. Read from the title through the appendices. Repair gaps a first-time reader would encounter. Check methods, figures, tables, references and conclusions against the evidence. Produce the offline HTML reading copy and a CSV of edits and reasons. Keep unresolved questions separate.
+
+## Practice with public reviews
+
+Read the [case studies and source notes](review-ml-paper/references/review-cases.md). Then try the [reviewer exercises](review-ml-paper/references/reviewer.md) on your own draft.
+
+> Use $review-ml-paper to challenge my main claim. Check whether the paper already answers the objection, including in the supplement. Show the smallest defensible text change. Recommend an experiment only if its result would change the conclusion.
 
 ## Review a revision
 
@@ -42,7 +48,9 @@ If you prefer Git, clone this repository outside the skills directory. Copy the 
 
 ## Release history
 
-**v0.3** separates evidence for control, mechanism and efficiency. It adds neutral baselines, checks for adverse results across models, and a worked example of cost per successful result. It also covers separate offline review packages.
+**[v0.4](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.4/downloads/releases/review-ml-paper-v0.4.zip)** adds a reviewer perspective, a check for answers already in the manuscript, practical exercises from public reviews and a separate assessment of what each author reply resolves.
+
+**[v0.3](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.3/downloads/releases/review-ml-paper-v0.3.zip)** separates evidence for control, mechanism and efficiency. It adds neutral baselines, checks for adverse results across models, and a worked example of cost per successful result. It also covers separate offline review packages.
 
 **[v0.2](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.2/downloads/releases/review-ml-paper-v0.2.zip)** adds claim-specific checks, a trace of one case across figures and prose, and prioritized student actions with completion tests.
 
