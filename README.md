@@ -39,6 +39,8 @@ If you prefer Git, clone this repository outside the skills directory. Copy the 
 
 ## Release history
 
+**[v0.1](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.1/downloads/releases/review-ml-paper-v0.1.zip)** adds an [opening check](review-ml-paper/references/structure.md#check-the-opening) for model scope, measurement details and evidence behind surprising contrasts.
+
 **v0** introduces the English review workflow, a student reading list, a complete manuscript review, an illustrated reading copy and a revision audit. The package contains only Markdown and YAML. The downloads are for installation. To inspect the skill first, open [SKILL.md](review-ml-paper/SKILL.md).
 
 [Latest version and SHA-256](downloads/latest.json)

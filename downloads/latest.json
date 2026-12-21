@@ -1,6 +1,6 @@
 {
-  "version": "v0",
-  "download": "releases/review-ml-paper-v0.zip",
-  "sha256": "1d3d1e0894b2e1ce2808de7c74dd4f2d224f77036657654e06e90b09df0c73ca",
-  "bytes": 18612
+  "version": "v0.1",
+  "download": "releases/review-ml-paper-v0.1.zip",
+  "sha256": "820142a7c5b2de2f02d1c1438918a24ec609c5ca1d1f69e8e3fa9f9cd11e0e3c",
+  "bytes": 19444
 }

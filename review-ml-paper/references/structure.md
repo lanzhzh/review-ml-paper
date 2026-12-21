@@ -8,6 +8,18 @@ Write the question, the strongest defensible answer without branding and the res
 
 For each central claim, identify its locator, required evidence, observed evidence, strongest plausible competing explanation and a result that would change the verdict. Distinguish observation, intervention, theoretical prediction and conjecture. If the gap is experimental, propose a minimal control and state how each outcome changes the wording. If a missing qualifier is enough, correct it without requesting unnecessary experiments.
 
+## Check the opening
+
+Read the first sentence of the abstract and introduction separately. What exactly was studied? What happens, and why might it surprise the reader? When the problem is a mismatch between a metric and observed behavior, put both in the same sentence. Let the next sentence explain why the mismatch matters.
+
+- **Scope.** Temporarily remove each modifier. If the claim now includes an untested model family, population or setting, restore it. Compare the subject with the title, experiment rows, captions and conclusion. Flag any unexplained broadening.
+- **Measurement.** Move evaluator names and scoring procedures to the first metric definition when they only explain how the score was obtained. Keep the distinction in the opening if removing it changes whose score is reported, conceals a disagreement between evaluators or reverses the finding. Define the measure before readers interpret a numerical comparison.
+- **Strength.** Check that the same cases support both sides of the contrast. Separate averages cannot establish that a failure occurs in high-scoring examples. Use “can” for a documented possibility. Words such as “severe” or “frequent” require evidence of magnitude or prevalence.
+
+For example, suppose only streaming systems were tested and individual high-scoring translations omitted names. Write “Streaming translation systems can omit names even when translation scores are high.” Explain which evaluator produced the scores in the evaluation section. If the finding depends on a disagreement, keep both judgments visible. “Human reviewers found missing names in translations that the automated evaluator rated highly.”
+
+In the edit rationale, identify the inference protected by a retained qualifier and say where any displaced detail is recovered. Verify that destination in the revised manuscript when available.
+
 ## Read the manuscript three ways
 
 1. Read only the title, abstract and introduction. Identify the problem, who cares, why a reasonable baseline fails, what the closest work leaves unsolved, the proposed change and the result under its actual conditions. Mark the first missing link. If the abstract is a catalogue, retain one decisive comparison and a material exception. Move supporting results to named locations. For theory, a precise conditional guarantee may replace a numerical headline.
