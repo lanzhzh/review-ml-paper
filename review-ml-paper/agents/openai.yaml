@@ -1,0 +1,4 @@
+interface:
+  display_name: "ML Paper Review"
+  short_description: "Check claims, revise prose and audit figures"
+  default_prompt: "Use $review-ml-paper to review this manuscript in English, trace its claims to evidence and explain the proposed edits."

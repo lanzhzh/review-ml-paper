@@ -1,0 +1,40 @@
+# ML Paper Review · v0
+
+[Download the latest ZIP](downloads/review-ml-paper.zip) or [keep a copy of v0](downloads/releases/review-ml-paper-v0.zip). Extract it. Move the complete review-ml-paper folder into ~/.agents/skills/ for your user account or .agents/skills/ in a repository for a project installation. Choose one location. Keep the agents and references folders beside SKILL.md. See [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills).
+
+Start a new Codex session. Type $review-ml-paper and select the skill. If it does not appear, check for an extra nested folder, then restart Codex. A quick test with invented data follows.
+
+> Use $review-ml-paper on this fictional sentence only. “Our system is twice as fast with unchanged quality.” At batch size one, decode time fell from 60 to 30 ms per token. Accuracy fell from 89% to 87% on 100 items. Give an English replacement and explain the evidence limits.
+
+Expect a distinction between token time and full-request latency and a two-percentage-point accuracy loss.
+
+## Review your paper
+
+Attach the authoritative manuscript in an environment approved for the work. Include relevant source tables, previous reviews and publication restrictions. Do not upload private drafts to the download website.
+
+> Use $review-ml-paper for a full English review of this draft. Read from the title through the appendices. Repair gaps a first-time reader would encounter. Check methods, figures, tables, references and conclusions against the evidence. Produce the offline HTML reading copy and a CSV of edits and reasons. Keep unresolved questions separate.
+
+## Review a revision
+
+> Use $review-ml-paper to compare this revision with the attached ledger. Verify each change against the actual text and graphics. Explain remaining gaps and any new overclaim.
+
+Read proposed edits before applying them. Original authors remain responsible for claims, disclosures and final wording.
+
+## Update or roll back
+
+Return to this repository. Compare its version with the heading in SKILL.md. Back up any customized folder outside the skills directory. Replace the whole folder with the downloaded one and start a new session. For a previous version use its dated or versioned download. Updates are manual.
+
+## What the skill checks
+
+- [First-time reader test](review-ml-paper/references/reader.md) with a fictional example
+- [Argument and section structure](review-ml-paper/references/structure.md)
+- [Whole-paper continuity](review-ml-paper/references/continuity.md)
+- [Scientific evidence](review-ml-paper/references/audit.md)
+- [Sentence-level editing](review-ml-paper/references/editing.md)
+- [Figures, tables and captions](review-ml-paper/references/visuals.md)
+
+## Release history
+
+**v0** introduces the English review workflow, a student reading list, a complete manuscript review, an illustrated reading copy and a revision audit. The package contains only Markdown and YAML. The downloads are for installation. To inspect the skill first, open [SKILL.md](review-ml-paper/SKILL.md).
+
+[Latest version and SHA-256](downloads/latest.json)
