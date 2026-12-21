@@ -26,6 +26,8 @@ Return to this repository. Compare its version with the heading in SKILL.md. Bac
 
 ## What the skill checks
 
+The [supervision guide](review-ml-paper/references/supervision.md) adapts ideas from [HKUSTDial Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills), © 2026 Yuyu Luo (methodology) and contributors. The adapted guide is distributed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See its attribution for changes and source links. It works offline without installing additional skills.
+
 - [First-time reader test](review-ml-paper/references/reader.md) with a fictional example
 - [Argument and section structure](review-ml-paper/references/structure.md)
 - [Whole-paper continuity](review-ml-paper/references/continuity.md)
@@ -38,6 +40,8 @@ Return to this repository. Compare its version with the heading in SKILL.md. Bac
 If you prefer Git, clone this repository outside the skills directory. Copy the inner `review-ml-paper` folder to your chosen skills location. To update, run `git pull --ff-only` in the clone and replace the installed copy. The main branch tracks the current release. The `v0` tag pins the original package.
 
 ## Release history
+
+**[v0.2](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.2/downloads/releases/review-ml-paper-v0.2.zip)** adds claim-specific checks, a trace of one case across figures and prose, and prioritized student actions with completion tests.
 
 **[v0.1](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.1/downloads/releases/review-ml-paper-v0.1.zip)** adds an [opening check](review-ml-paper/references/structure.md#check-the-opening) for model scope, measurement details and evidence behind surprising contrasts.
 
