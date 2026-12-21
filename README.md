@@ -1,6 +1,6 @@
 # ML Paper Review
 
-[Download the latest ZIP](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/main/downloads/review-ml-paper.zip) or [keep a copy of v0](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0/downloads/releases/review-ml-paper-v0.zip). Extract it. Move the complete review-ml-paper folder into ~/.agents/skills/ for your user account or .agents/skills/ in a repository for a project installation. Choose one location. Keep the agents and references folders beside SKILL.md. See [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills).
+[Download v0.3](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.3/downloads/releases/review-ml-paper-v0.3.zip) or [keep a copy of v0](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0/downloads/releases/review-ml-paper-v0.zip). Extract it. Move the complete review-ml-paper folder into ~/.agents/skills/ for your user account or .agents/skills/ in a repository for a project installation. Choose one location. Keep the agents and references folders beside SKILL.md. See [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills).
 
 Start a new Codex session. Type $review-ml-paper and select the skill. If it does not appear, check for an extra nested folder, then restart Codex. A quick test with invented data follows.
 
@@ -31,6 +31,7 @@ The [supervision guide](review-ml-paper/references/supervision.md) adapts ideas 
 - [First-time reader test](review-ml-paper/references/reader.md) with a fictional example
 - [Argument and section structure](review-ml-paper/references/structure.md)
 - [Whole-paper continuity](review-ml-paper/references/continuity.md)
+- [Comparison checks and a worked example](review-ml-paper/references/comparisons.md)
 - [Scientific evidence](review-ml-paper/references/audit.md)
 - [Sentence-level editing](review-ml-paper/references/editing.md)
 - [Figures, tables and captions](review-ml-paper/references/visuals.md)
@@ -40,6 +41,8 @@ The [supervision guide](review-ml-paper/references/supervision.md) adapts ideas 
 If you prefer Git, clone this repository outside the skills directory. Copy the inner `review-ml-paper` folder to your chosen skills location. To update, run `git pull --ff-only` in the clone and replace the installed copy. The main branch tracks the current release. The `v0` tag pins the original package.
 
 ## Release history
+
+**v0.3** separates evidence for control, mechanism and efficiency. It adds neutral baselines, checks for adverse results across models, and a worked example of cost per successful result. It also covers separate offline review packages.
 
 **[v0.2](https://raw.githubusercontent.com/lanzhzh/review-ml-paper/v0.2/downloads/releases/review-ml-paper-v0.2.zip)** adds claim-specific checks, a trace of one case across figures and prose, and prioritized student actions with completion tests.
 
