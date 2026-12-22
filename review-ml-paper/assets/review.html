@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'sha256-{{digest}}'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>{{title}} · Paper review</title>
+<style>{{css}}</style>
+</head>
+<body>
+<nav id="tools" hidden aria-label="Review tools">
+  <strong>Paper review</strong>
+  <select id="outline" aria-label="Paper outline">{{outline}}</select>
+  <button id="highlight" aria-pressed="false">Highlight edits</button>
+  <button id="browse" aria-controls="panel" aria-expanded="false">Browse edits</button>
+  <button id="save" class="primary">Review <span id="progress"></span></button>
+</nav>
+<p id="warning" role="status" hidden></p>
+<main>
+  <header>
+    <p class="source">{{source}}</p>
+    <details open>
+      <summary>Review memo</summary>
+      <p>{{memo}}</p>
+      <details id="feedback"><summary>Section notes</summary>{{feedback}}</details>
+    </details>
+  </header>
+  <article>{{article}}</article>
+  <div id="ledger"><h2>Edit ledger</h2>{{ledger}}</div>
+</main>
+<aside id="panel" hidden aria-label="Edit details" tabindex="-1">
+  <div class="row">
+    <select id="filter" aria-label="Entries">
+      <option value="edits">Proposed edits</option>
+      <option value="pending">Pending edits</option>
+      <option value="queries">Author queries</option>
+      <option value="notes">With comments</option>
+      <option value="all">All passages</option>
+    </select>
+    <button id="close" aria-label="Close panel" title="Close (Esc)">×</button>
+  </div>
+  <input id="search" type="search" aria-label="Search selected entries" placeholder="Find an ID, phrase or reason">
+  <div class="row" id="steps">
+    <button id="prev" aria-label="Previous edit" title="Previous (←)">← Prev</button>
+    <span id="position" aria-live="polite"></span>
+    <button id="next" aria-label="Next edit" title="Next (→)">Next →</button>
+  </div>
+  <div id="scroll">
+    <div id="entry"></div>
+    <div id="actions" class="row">
+      <button id="accept" title="Preview the proposal (A)">Accept</button>
+      <button id="reject" title="Keep the original (R)">Reject</button>
+      <button id="reset" title="Reset decision, keep comment (U)">Reset</button>
+    </div>
+    <label id="note">Comment <textarea id="comment" rows="3" placeholder="Add a note…"></textarea></label>
+    <p class="hint">← / → navigate · A accept · R reject · U reset · C comment · Esc close</p>
+  </div>
+</aside>
+<dialog id="menu" aria-labelledby="menu-title">
+  <div class="row"><h2 id="menu-title">Your review</h2><button id="done" aria-label="Close review">×</button></div>
+  <p id="summary"></p>
+  <p>Pending edits preview the proposal. Reject restores the source. Your decisions only change this copy.</p>
+  <label>Reviewer (optional) <input id="reviewer" maxlength="100"></label>
+  <label><input id="advance" type="checkbox"> Advance after each decision</label>
+  <p id="storage"></p>
+  <button id="export" class="primary">Export JSON</button>
+  <button id="snapshot">Save reviewed HTML</button>
+  <p class="hint">JSON includes excerpts and comments. HTML includes the full paper and feedback. Share only with authorized readers.</p>
+  <label>Resume or combine reviews (JSON)<input id="file" type="file" accept=".json,application/json"></label>
+  <p id="import-status" role="status"></p>
+  <div id="import-options" hidden>
+    <button id="merge">Merge feedback</button>
+    <button id="replace">Replace my review</button>
+  </div>
+</dialog>
+<dialog id="zoom" aria-label="Enlarged image"><button id="shrink">Close</button></dialog>
+<script id="review-data" type="application/json" data-document="{{fingerprint}}">{}</script>
+<script>{{script}}</script>
+</body>
+</html>
