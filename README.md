@@ -14,6 +14,17 @@ Attach the authoritative manuscript in an environment approved for the work. Inc
 
 > Use $review-ml-paper for a full English review of this draft. Read from the title through the appendices. Repair gaps a first-time reader would encounter. Check methods, figures, tables, references and conclusions against the evidence. Produce the offline HTML reading copy and a CSV of edits and reasons. Keep unresolved questions separate.
 
+## Try the offline review template
+
+The optional [offline template](review-ml-paper/references/offline-review.md) builds a reading copy and CSV ledger from the same review. Open the HTML in a browser to compare passages, accept or reject suggestions, leave comments and return feedback. The original manuscript stays untouched.
+
+From a checkout containing the template, try the [fictional example](examples/review.json) with Python 3.10+.
+
+    python3 review-ml-paper/scripts/render_review.py examples/review.json demo
+    python3 -m unittest discover -s tests
+
+Open `demo/review.html` directly. The renderer uses the Python standard library. The optional browser check, `python3 tests/check_browser.py`, requires Playwright for Python and its Chromium browser. The existing v0.4 download predates the template.
+
 ## Practice with public reviews
 
 Read the [case studies and source notes](review-ml-paper/references/review-cases.md). Then try the [reviewer exercises](review-ml-paper/references/reviewer.md) on your own draft.

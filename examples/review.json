@@ -1,0 +1,89 @@
+{
+  "source": "Fictional example · Draft 2 · Pages 1–3",
+  "memo": "Narrow the headline to the measured workload. The cache reduced median latency for repeated queries. The draft leaves the cost of filling it unclear. Before submission, report that cost and check whether the gain survives on a cold start.",
+  "sections": [
+    {
+      "heading": "Title and abstract",
+      "feedback": "Name the workload in the title and give the reader a unit for the improvement.",
+      "units": [
+        {
+          "id": "T1", "page": "1", "type": "title", "decision": "revise",
+          "original": "Faster Retrieval with a Small Cache",
+          "replacement": "Faster Retrieval for Repeated Queries with a Small Cache",
+          "rationale": "The experiment replays one query stream. The old title also suggests an improvement on unseen queries."
+        },
+        {
+          "id": "S1", "page": "1", "type": "sentence", "decision": "retain",
+          "original": "A search service often receives the same query twice.",
+          "rationale": "This motivates caching before introducing the experiment."
+        },
+        {
+          "id": "S2", "page": "1", "type": "sentence", "decision": "revise", "join": true,
+          "original": "Our cache makes retrieval twice as fast.",
+          "replacement": "On a second pass over 800 queries, a cache of 64 results reduced median retrieval latency from 18 to 9 ms.",
+          "rationale": "The two medians characterize a warm cache. They say little about throughput or the first pass."
+        }
+      ]
+    },
+    {
+      "heading": "1  Experiment",
+      "feedback": "Keep the control and the cached run on the same query sequence. Ask the authors to confirm when timing began.",
+      "units": [
+        {
+          "id": "S3", "page": "1", "type": "sentence", "decision": "split",
+          "original": "We ran both systems on the same machine in the same order and stored 64 results.",
+          "replacement": "Both systems processed the same query sequence on one machine. The cached system stored the 64 most recent distinct results.",
+          "rationale": "Separate the shared controls from the eviction policy specified in Appendix A."
+        },
+        {
+          "id": "Q1", "page": "1", "type": "sentence", "decision": "verify",
+          "original": "The timing window began with the second pass.",
+          "rationale": "Check the timer in the experiment driver. Does the timed interval exclude cache initialization?"
+        }
+      ]
+    },
+    {
+      "heading": "2  Results",
+      "feedback": "The latency and memory columns should be read together. The reported memory covers the cache only.",
+      "units": [
+        {
+          "id": "S4", "page": "2", "type": "sentence", "decision": "retain",
+          "original": "Median retrieval latency fell by 9 ms with 4 MB of extra cache storage (Table 1).",
+          "rationale": "The sentence reports both the measured benefit and its storage cost."
+        },
+        {
+          "id": "B1", "page": "2", "type": "table", "decision": "revise",
+          "original": "Table 1. System comparison.",
+          "replacement": "Table 1. Median retrieval time and cache storage on the second pass over 800 queries.",
+          "rationale": "Identify the statistic and the workload so the table can stand on its own.",
+          "table": [
+            ["Method", "Time (ms)", "Cache (MB)"],
+            ["Uncached", "18", "0"],
+            ["Cached", "9", "4"]
+          ]
+        },
+        {
+          "id": "S5", "page": "2", "type": "sentence", "decision": "delete",
+          "original": "The cache will improve every deployed search service.",
+          "rationale": "The experiment used a single replay trace and did not measure deployment performance."
+        },
+        {
+          "id": "S6", "page": "2", "type": "sentence", "decision": "add",
+          "replacement": "A stream of distinct queries may see little benefit from caching.",
+          "rationale": "State the limitation of reusing results after an exact match."
+        }
+      ]
+    },
+    {
+      "heading": "Appendix A  Cache policy",
+      "feedback": "The eviction rule is explicit. There are no external citations in this invented example.",
+      "units": [
+        {
+          "id": "A1", "page": "3", "type": "paragraph", "decision": "retain",
+          "original": "Each exact match moves the result to the front of the list. On overflow the cache drops the last entry.",
+          "rationale": "This gives an operational definition of recency, including the overflow case."
+        }
+      ]
+    }
+  ]
+}

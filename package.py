@@ -9,6 +9,8 @@ v=sys.argv[1]
 assert re.fullmatch('v[0-9]+(?:[.][0-9]+)*',v)
 assert '# ML Paper Review · '+v+'\n' in (s/'SKILL.md').read_text()
 paths=[s/'SKILL.md',s/'agents/openai.yaml']+[s/'references'/(name+'.md') for name in ['audit','comparisons','continuity','editing','reader','review-cases','reviewer','structure','supervision','visuals']]
+paths += [s/'references/offline-review.md',s/'scripts/render_review.py']
+paths += [s/'assets'/name for name in ('review.html','review.css','state.js','review.js')]
 for f in paths:
  assert not f.is_symlink()
  for ref in re.findall(r'\]\((references/[^)#]+)',f.read_text()):assert s/ref in paths

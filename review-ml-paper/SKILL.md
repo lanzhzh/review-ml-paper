@@ -66,4 +66,6 @@ Check the continuous revision without the critique, including section boundaries
 
 For a full draft, provide a self-contained offline HTML review and CSV ledger when file creation is available. Give a short decision memo, a continuous English reading copy with figures and tables, section-level feedback, word-level edits with rationales, and citation and appendix checks. Keep the clean manuscript free of review commentary. Link each replacement back to the source and the reason. Include stable ID, section, page, unit type, original, decision, replacement and rationale in the ledger. Never count a paragraph or an author query as a sentence rewritten.
 
+When Python 3.10+ is available, the [optional offline template](references/offline-review.md) can generate the reading copy and CSV from one structured review. Review the rendered manuscript first. Use another self-contained layout if needed to preserve the paper. Check the exported copy against the source before handoff.
+
 If a fact remains unknown, use a conservative supported alternative and give the author a separate verification question. For a revision, compare the actual new file against the earlier ledger. Preserve issue IDs, document the new evidence and distinguish resolved, partial, open and unverifiable issues. Never present partial coverage as a complete review.
